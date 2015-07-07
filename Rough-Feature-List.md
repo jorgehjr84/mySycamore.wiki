@@ -1,5 +1,6 @@
   * Feature - Yak Shaving
   * Feature - Basic HTML scaffolded and linked for the different views. ( Home View, Tree View, Submit View, and Relative View)
+  * Feature - "Cards" styled and when clicked take you to the relative view.
   * Feature - nav bar is in place
   * Feature - nav bar styled with links
   * Feature - Card is in place and you can click on the caret to reveal a dropdown
