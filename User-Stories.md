@@ -1,16 +1,10 @@
 ## MVP
 
-* A User can view family members
-     * Family members are displayed in cards. They are structured as a split button with dropdown.
-     *  When you click on a family members' card you are taken to a "detailed view" where you can see their details.
-     (If you click on the main button section)
-
-
 * A User can add family members
-     * There is a caret on the side of a family members "card"
-     * from the dropdown you can select add a certain type of family member.
-     * Once you click on which family member to add, you are taken to the "submit" view
-     * In the "submit" view you are brought to an input form.
+     * A user can add family members by clicking on the caret on the top right corner of their "card"
+     * A user can select the type of relative they want to add
+     * When a user selects what type of relative they want to add, they are taken to the "submit" view
+     * A user can fill out a form to add information to that relative they want to add.
      * In the input form you can fill out
 
           * Date of Birth
@@ -19,6 +13,15 @@
           * Contact info 
           * Can add photos
 
+     * A user can click on the "submit" button to save the relative they added
+     * When a user clicks on the "submit" button, they save their relative and are brought back to the "tree" view where their new addition is displayed.
+
+
+
+* A User can view family members
+     * Family members are displayed in cards. They are structured as a split button with dropdown.
+     *  When you click on a family members' card you are taken to a "detailed view" where you can see their details.
+     (If you click on the main button section)
 
 * A User can edit family members
      * can edit a families info
