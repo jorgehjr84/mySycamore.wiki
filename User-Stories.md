@@ -1,11 +1,12 @@
 ## MVP - A user can add/edit/delete relatives from a list
 
 * A User can add family members
+     * A user sees a "card"
      * A user can add family members by clicking on the caret on the top right corner of their "card"
      * A user has the option of which type of relative they want to add
          The options are Parent, Sibling, Spouse, Child
 
-     * When a user selects what type of relative they want to add, the "submit" modal
+     * When a user selects what type of relative they want to add, the "submit" view comes up 
      * A user can fill out a form to add information to that relative they want to add.
      * In the input form you can fill out
           * Name
@@ -16,6 +17,7 @@
           * Can add photos
 
      * A user can click on the "submit" button to save the relative they added
+https://github.com/jorgehjr84/mySycamore/issues/8 
      * When a user clicks on the "submit" button, they save their relative and are brought back to the "tree" view where their new addition is displayed.
 
 
