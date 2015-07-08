@@ -19,23 +19,22 @@
 
 
 * A User can view family members
-     * Family members are displayed in cards. They are structured as a split button with dropdown.
-     *  When you click on a family members' card you are taken to a "detailed view" where you can see their details.
-     (If you click on the main button section)
+     * A user can click on the "tree" link to see all of their relatives
+     * A user can click on a certain relative and they are taken to a "detailed" view with the information of that relative.
+     * A user can click on the "home" button and be shown their immediate family.
 
 * A User can edit family members
-     * can edit a families info
-     * When you click on the gear within the card, there is a dropdown menu with "edit" and "delete"
-     * When you click on "edit," you are taken to the "submit" view and you the original info about a relative is populated.
-     * There you can overwrite the information already populated about that relative.
+     * A user can click on the "gear" icon in the top left of the "card" to select "edit" to edit a relatives information
+     * A user can click submit after making the "edit"s and the new information will be stored
+     
 
 
 * A User can delete family members
-     * When you click on the gear within the card, there is a dropdown menu with "edit" and "delete"
-     * When you click on delete a relative their data is deleted from Firebase.
-     * The card itself is deleted.
+     * A user can click on the "gear" icon in the top left of the "card" and select "delete" to delete relatives
+     * When you click on "delete" a relative that relative is no longer displayed in the treeFirebase.
 
 ## Stretch Goals
 
    * Login with Facebook
    * Adding a hover state when you hover on a card.
+   * Add pictures from your local computer
