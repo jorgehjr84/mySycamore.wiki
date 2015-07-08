@@ -1,4 +1,4 @@
-## MVP
+## MVP - A user can add/edit/delete relatives from a list
 
 * A User can add family members
      * A user can add family members by clicking on the caret on the top right corner of their "card"
