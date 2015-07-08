@@ -2,6 +2,7 @@
 
 * A User can add family members
      * A user can add family members by clicking on the caret on the top right corner of their "card"
+     * A user has the option of which type of relative they want to add
      * A user can select the type of relative they want to add
      * When a user selects what type of relative they want to add, they are taken to the "submit" view
      * A user can fill out a form to add information to that relative they want to add.
